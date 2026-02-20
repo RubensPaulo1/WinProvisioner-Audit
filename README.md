@@ -14,6 +14,6 @@ Sistema automatizado para criação e gerenciamento de usuários locais no Windo
 - Assinatura digital de logs
 
 
-# Projeto desenvolvido para demonstrar automação de sistema operacional, boas práticas de segurança e arquitetura auditável.
+Projeto desenvolvido para demonstrar automação de sistema operacional, boas práticas de segurança e arquitetura auditável.
 
 Python 3.10 ou superior
