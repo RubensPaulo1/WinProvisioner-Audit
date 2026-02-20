@@ -1,0 +1,17 @@
+[
+  {
+    "nome": "teste_user1",
+    "passwd": "Senha@123",
+    "group": "Usuários"
+  },
+  {
+    "nome": "teste_admin1",
+    "passwd": "Admin@123",
+    "group": "Usuários"
+  },
+  {
+    "nome": "teste_user2",
+    "passwd": "User@456",
+    "group": "Usuários"
+  }
+]
